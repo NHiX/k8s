@@ -1,0 +1,8 @@
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated files
+tickets_a_traiter/*.png
+*.xlsx
